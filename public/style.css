@@ -1,0 +1,23 @@
+body {
+  background-color: #f5f7fa;
+}
+
+.card {
+  border: none;
+  border-radius: 0.75rem;
+}
+
+.card-header {
+  border-radius: 0.75rem 0.75rem 0 0 !important;
+}
+
+.table th {
+  font-size: 0.85rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.badge-score {
+  font-size: 0.9rem;
+  padding: 0.35em 0.65em;
+}
