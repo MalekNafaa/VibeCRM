@@ -1,0 +1,37 @@
+[
+  {
+    "id": "e594c76c-6ff3-49e4-abd4-469310d306ab",
+    "type": "Lead",
+    "name": "Malek Altarhuni",
+    "email": "maleknafaa4@gmail.com",
+    "company": "",
+    "phone": "0603085996",
+    "status": "New",
+    "score": 70,
+    "createdAt": "2026-04-27T13:56:22.257Z",
+    "scoringStrategy": "FastTrack"
+  },
+  {
+    "id": "8cf1193b-400e-4575-869f-d70ab79d9335",
+    "type": "Lead",
+    "name": "Malek Altarhuni\\",
+    "email": "malek.elmabrouk.altarhuni@stu.ibu.edu.ba",
+    "company": "",
+    "phone": "0603085996",
+    "status": "New",
+    "score": 75,
+    "createdAt": "2026-04-27T13:56:26.127Z",
+    "scoringStrategy": "Standard"
+  },
+  {
+    "id": "bc72425f-140b-4204-b990-271e1b1cde36",
+    "type": "Lead",
+    "name": "Malek Altarhuni",
+    "email": "malek.elmabrouk.altarhuni@stu.ibu.edu.ba",
+    "company": "",
+    "phone": "0603085996",
+    "status": "New",
+    "score": null,
+    "createdAt": "2026-04-27T13:56:32.229Z"
+  }
+]
