@@ -122,7 +122,7 @@ Tests:       7 passed, 7 total
 
 ## Deployment
 
-**Live URL:** _https://vibecrm.onrender.com_ ← replace after deploying
+**Live URL:** https://vibecrm.onrender.com
 
 Deployed on [Render](https://render.com):
 
